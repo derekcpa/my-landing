@@ -9,7 +9,7 @@ const SCOPE = new URL('./', self.location).href;
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION)
-    .then(c => c.addAll(CORE))
+    .then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'no-cache' }))))
     .then(() => self.skipWaiting()));
 });
 
