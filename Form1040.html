@@ -2,7 +2,36 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<meta name="application-name" content="US_TAX">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="US_TAX">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash/1320x2868.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash/1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash/1260x2736.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash/1290x2796.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash/1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash/1284x2778.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash/1170x2532.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash/1125x2436.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash/1242x2688.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash/828x1792.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash/750x1334.png">
+<link rel="apple-touch-startup-image" media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash/2048x2732.png">
+<link rel="apple-touch-startup-image" media="(device-width: 1032px) and (device-height: 1376px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash/2064x2752.png">
+<link rel="apple-touch-startup-image" media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash/1668x2388.png">
+<link rel="apple-touch-startup-image" media="(device-width: 834px) and (device-height: 1210px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash/1668x2420.png">
+<link rel="apple-touch-startup-image" media="(device-width: 820px) and (device-height: 1180px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash/1640x2360.png">
+<link rel="apple-touch-startup-image" media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash/1620x2160.png">
+<link rel="apple-touch-startup-image" media="(device-width: 744px) and (device-height: 1133px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash/1488x2266.png">
 <title>Form 1040 세액 계산 흐름도 (Schedule · K-1 포함)</title>
 <meta name="claude:search" content="Interactive flowchart of how US source documents, supporting forms, Schedules 1–3, Schedule A and K-1s flow into the TY2026 Form 1040 and total tax. Click any box or line to trace inflows and outflows, see a worked example amount and step-by-step calculation, and switch between English and Korean. Each line also shows its location on captured pages of the IRS 2026 draft forms, with an audit tab that boxes every numbered line. Includes a K-1 loss-limitation walkthrough and a full worked example tab; a tax study map for CPA exam preparation.">
 <style>
@@ -440,6 +469,58 @@ body.en .only-ko{display:none} body:not(.en) .only-en{display:none}
 .knote{font-size:11.5px;color:#64748b}
 @media (max-width:900px){.ksb{grid-template-columns:1fr}}
 footer{max-width:1440px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:12px}
+
+
+/* ===== ⓪ drill-down ===== */
+#tab-drill .lead{margin:4px 0 12px;color:#475569;font-size:14px}
+.dcrumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px;margin:0 0 12px;padding:8px 12px;background:#f1f5f9;border-radius:10px;position:sticky;top:0;z-index:5}
+.dcrumb a{color:#1d4ed8;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.dcrumb span{color:#94a3b8}.dcrumb b{color:#0f172a}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:start}
+.dside{position:sticky;top:52px;max-height:calc(100vh - 110px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+.dsec{font-size:12.5px;font-weight:800;color:#475569;margin:14px 0 6px;display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.dsec small{font-weight:600;color:#94a3b8;font-size:11.5px}
+.dwf{display:flex;flex-direction:column;gap:3px}
+.drow{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) 128px;gap:10px;align-items:center;text-align:left;width:100%;border:1px solid transparent;background:#fff;border-radius:8px;padding:6px 8px;font:inherit;color:inherit;cursor:pointer}
+.drow:hover,.drow.hot{border-color:#93c5fd;background:#eff6ff}
+.drow.leaf{cursor:default}.drow.leaf:hover{border-color:transparent;background:#fff}
+.drow.sub{background:#f8fafc;font-weight:700}
+.drow.res{background:#ecfdf5;font-weight:800;cursor:default;border-color:#a7f3d0}
+.drow.lim{background:#fff7ed}
+.dl{font-size:13px;line-height:1.35;min-width:0}
+.dl small{display:block;font-size:11.5px;color:#64748b;font-weight:500;margin-top:1px}
+.dl em{font-style:normal;background:#fed7aa;color:#9a3412;font-size:10.5px;font-weight:800;border-radius:4px;padding:0 5px;margin-left:5px}
+.dop{display:inline-block;min-width:22px;color:#047857;font-weight:800}
+.dv{text-align:right;font-weight:800;font-variant-numeric:tabular-nums;font-size:13px;white-space:nowrap}
+.dv i{font-style:normal;color:#1d4ed8;margin-left:6px}
+.dtrk{position:relative;height:16px;background:#f1f5f9;border-radius:4px}
+.dbar{position:absolute;top:2px;height:12px;border-radius:3px}
+.dbar.tot{background:#2563eb}.dbar.up{background:#16a34a}.dbar.down{background:#dc2626}.dbar.lim{background:#ea580c}
+.dzero{position:absolute;top:0;bottom:0;width:1px;background:#64748b}
+.dhead{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff}
+.dhead h3{margin:0;font-size:18px}.dk{font-size:11px;font-weight:800;color:#64748b;letter-spacing:.3px}
+.dsub{font-size:13px;color:#475569;margin-top:2px}
+.damt{font-size:20px;font-weight:800;color:#047857;white-space:nowrap}
+.dacts{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 2px}
+.dleaf{margin-top:12px;padding:12px;border-radius:10px;background:#f8fafc;color:#475569;font-size:13px}
+.dnote{font-size:12px;color:#64748b;margin:6px 2px}
+.douts{display:flex;flex-wrap:wrap;gap:6px}
+.dchip{border:1px solid #fdba74;background:#fff7ed;color:#9a3412;border-radius:8px;padding:4px 10px;font-size:12.5px;cursor:pointer}
+.dchip b{color:#0f172a;margin-left:4px}
+.dtree{font-size:12.5px}
+.dtn .dtk{padding-left:16px;border-left:1px dashed #cbd5e1;margin-left:9px}
+.dtl{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:4px;align-items:baseline;padding:3px 2px;border-radius:6px}
+.dtl:hover{background:#f8fafc}
+.dtog{border:0;background:none;cursor:pointer;color:#2563eb;font-size:12px;padding:0;width:18px}
+.dtog.off{color:#cbd5e1;cursor:default;text-align:center}
+.dtt{cursor:pointer;min-width:0}.dtt:hover,.dtt.hot{color:#1d4ed8;text-decoration:underline}
+.dtn.leaf .dtt{cursor:default;color:#475569;text-decoration:none}
+.dtop{display:inline-block;min-width:16px;color:#047857;font-weight:800}
+.dtsrc{color:#64748b;font-size:11.5px}
+.dtv{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lnk{border:0;background:none;color:#1d4ed8;cursor:pointer;font:inherit;padding:0;text-decoration:underline}
+@media (max-width:1000px){ .dgrid{grid-template-columns:minmax(0,1fr)} .dside{position:static;max-height:none} }
+@media (max-width:640px){ .drow{grid-template-columns:minmax(0,1fr) 110px;grid-template-areas:"l v" "b b";row-gap:4px} .drow .dl{grid-area:l} .drow .dv{grid-area:v} .drow .dtrk{grid-area:b} .dhead{flex-direction:column} }
 /* ================= responsive ================= */
 .panel{overflow-x:hidden}
 .panel .pgrid>*{min-width:0}
@@ -499,18 +580,91 @@ footer{max-width:1440px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
   .fbox:hover{box-shadow:none;border-color:#e2e8f0}
   .pcalc tr[data-i]:hover td{background:inherit}
 }
+
+/* ================= app shell: safe areas + phone layout ================= */
+:root{--sat:env(safe-area-inset-top,0px);--sar:env(safe-area-inset-right,0px);--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px);--bar:40px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--sat) + 60px)}
+body{-webkit-tap-highlight-color:transparent;padding-bottom:calc(var(--bar) + var(--sab) + 4px)}
+body::before{content:"";position:fixed;z-index:300;top:0;left:0;right:0;height:var(--sat);background:#0f172a}
+.brand{display:none}
+header{padding-top:calc(24px + var(--sat));padding-left:calc(24px + var(--sal));padding-right:calc(24px + var(--sar))}
+main,.tabs,footer{padding-left:calc(24px + var(--sal));padding-right:calc(24px + var(--sar))}
+#sheetbar{height:calc(var(--bar) + var(--sab));padding:0 var(--sar) var(--sab) var(--sal)}
+.panel.full{top:calc(10px + var(--sat))!important;bottom:calc(var(--bar) + 12px + var(--sab))!important;left:calc(16px + var(--sal))!important;right:calc(16px + var(--sar))!important}
+.panel,.dside,.omodal-view{overscroll-behavior:contain}
+.omodal{padding:var(--sat) var(--sar) var(--sab) var(--sal);box-sizing:border-box}
+.dcrumb{top:var(--sat)}
+.dside{top:calc(52px + var(--sat));max-height:calc(100dvh - 110px - var(--sat) - var(--sab))}
+@media (pointer:coarse){
+  .tab,.btn,.lbtn,.subtab,.psz,.sbt,.sb-tools button,.fb-act button,.tbtn button,.dchip,.lnk,.pbk{min-height:40px}
+  .btn,.lbtn,.subtab{padding-top:8px;padding-bottom:8px}
+  .lnk{padding:0 6px}
+  .dtl{grid-template-columns:38px minmax(0,1fr) auto;align-items:center}
+  .dtog{width:38px;height:38px;font-size:15px}
+  .dtt{padding:9px 0}
+  .dtn .dtk{padding-left:4px;margin-left:12px}
+  .dcrumb a{padding:9px 2px;margin:-9px 0}
+  .sbt .x,.panel .x{min-width:36px;min-height:36px;display:grid;place-items:center}
+  .dl small,.dsec small,.dtsrc,table.mc,.srcchip,.pcalc td.rn,.fb-sub,.fb-how,.frows,.fsec small,.tsub,.tt,.mc-none{font-size:12.5px}
+}
+@media (max-width:760px),(max-height:500px) and (pointer:coarse){
+  :root{--bar:48px}
+  header{padding:0 0 4px}
+  .langbar{float:none!important;position:static!important;display:flex;align-items:center;gap:8px;margin:0 0 12px!important;padding:calc(8px + var(--sat)) calc(12px + var(--sar)) 8px calc(12px + var(--sal));background:#0f172a;border:0!important;border-radius:0!important}
+  .brand{display:flex;align-items:center;gap:9px;margin-right:auto;color:#fff;font-weight:800;font-size:16px;letter-spacing:.2px}
+  .brand svg{width:30px;height:30px;display:block}
+  .langbar .lbtn{border:1px solid rgba(255,255,255,.3);border-radius:10px;background:none;color:#cbd5e1;padding:8px 11px;font-size:13px}
+  .langbar .lbtn.on{background:#fff;color:#0f172a}
+  h1,header .sub{margin-left:calc(14px + var(--sal))!important;margin-right:calc(14px + var(--sar))!important}
+  h1{font-size:20px;line-height:1.3}
+  header .sub{font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+  header .sub.all{display:block}
+  main,footer{padding-left:calc(12px + var(--sal));padding-right:calc(12px + var(--sar))}
+  .tabs{position:sticky;top:var(--sat);z-index:40;margin-top:8px;background:var(--bg);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:6px calc(12px + var(--sar)) 6px calc(12px + var(--sal))}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;padding:8px 13px;font-size:13.5px}
+  .dcrumb{top:calc(var(--sat) + 52px);flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+  .dcrumb::-webkit-scrollbar{display:none}
+  .panel.full{inset:0 0 calc(var(--bar) + var(--sab)) 0!important;border-radius:0;border:0;box-shadow:none;padding:calc(12px + var(--sat)) calc(14px + var(--sar)) 28px calc(14px + var(--sal))}
+  .panel .x{width:44px;height:44px;top:0}
+  .pback{top:-4px}
+  body.nosheet{padding-bottom:calc(16px + var(--sab));--bar:0px}
+  body.nosheet #sheetbar{display:none}
+  .sbt{height:40px}.sbt.on{height:43px}
+  .sb-nav button{min-width:34px;min-height:40px}
+  .omodal-in{width:100%;height:100%;border-radius:0}
+  .omodal{background:#fff}
+  .pwa-inst{order:-1}
+  .brand{order:-2}
+  .langbar .lbtn,.pwa-inst{white-space:nowrap;flex:none}
+  .lbtn .lo{display:none}
+}
+@media (max-width:350px){.langbar{gap:6px!important}.brand svg{display:none!important}}
+@media (max-height:500px) and (pointer:coarse){
+  header .sub{-webkit-line-clamp:1}
+  .panel.full .origview{height:62vh!important;min-height:0}
+  .sb-hint{display:none}
+}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="langbar"><button class="lbtn" data-lang="en">EN · Official</button><button class="lbtn" data-lang="ko">한글</button></div>
+  <div class="langbar" data-install-slot><span class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="brandg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f62e8"/><stop offset="1" stop-color="#16307a"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#brandg)"/><g transform="translate(256 256) scale(1) translate(-256 -256)">
+<path d="M150 104h150l74 74v230a30 30 0 0 1-30 30H150a30 30 0 0 1-30-30V134a30 30 0 0 1 30-30z" fill="#0a1433" opacity=".32" transform="translate(12 14)"/>
+<path d="M156 84h146l82 82v232a30 30 0 0 1-30 30H156a30 30 0 0 1-30-30V114a30 30 0 0 1 30-30z" fill="#fff"/>
+<path d="M302 84l82 82h-56a26 26 0 0 1-26-26z" fill="#c7d7f5"/>
+<path d="M176 376C262 376 250 206 336 206" fill="none" stroke="#16307a" stroke-width="30" stroke-linecap="round"/>
+<circle cx="200" cy="222" r="32" fill="none" stroke="#10b981" stroke-width="26"/>
+<circle cx="312" cy="350" r="32" fill="none" stroke="#f59e0b" stroke-width="26"/>
+<rect x="164" y="124" width="92" height="20" rx="10" fill="#c7d7f5"/></g></svg>US_TAX</span><button class="lbtn" data-lang="en">EN<span class="lo"> · Official</span></button><button class="lbtn" data-lang="ko">한글</button></div>
   <h1 data-en="Form 1040 Tax Computation Flow">Form 1040 세액 계산 흐름도</h1>
   <div class="sub" data-en="Source documents → supporting forms → schedules → Form 1040 → total tax (tax liability) → refund / amount you owe · includes Schedule K-1 (1065 · 1120-S · 1041) · <b>TY2026 Form 1040 draft line numbers</b> (OBBBA) · every line of Schedules 1 · 1-A · 2 · 3 · A shown · line captions follow the official IRS wording">원천 서류 → 보조 서식 → Schedule → Form 1040 → 총세액(Tax liability) → 환급/추가납부 · Schedule K-1(1065·1120-S·1041) 포함 · <b>TY2026 Form 1040 서식 초안 라인 기준</b>(OBBBA 반영) · Schedule 1 · 1-A · 2 · 3 · A는 모든 라인 표시</div>
 </header>
 
 <nav class="tabs">
-  <button class="tab on" data-tab="flow" data-en="① Full flow">① 전체 흐름도</button>
+  <button class="tab on" data-tab="drill" data-en="⓪ Tax formula drill-down">⓪ 세액 공식 드릴다운</button>
+  <button class="tab" data-tab="flow" data-en="① Full flow">① 전체 흐름도</button>
   <button class="tab" data-tab="k1" data-en="② Schedule K-1 detail">② Schedule K-1 상세</button>
   <button class="tab" data-tab="rules" data-en="③ Key rules">③ 핵심 규칙 요약</button>
   <button class="tab" data-tab="ex" data-en="④ Worked example">④ 계산 예시</button>
@@ -519,7 +673,12 @@ footer{max-width:1440px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
 
 <main>
 <!-- ============ TAB 1 ============ -->
-<section id="tab-flow">
+<section id="tab-drill">
+  <p class="lead" data-en="Start from the tax formula. Click any bar to go one level down to the amounts that make it up — all the way to the source documents. The tree (on the right, or below on a phone) opens several levels at once; the breadcrumb takes you back up.">세액 공식에서 출발해 막대를 누르면 그 금액을 이루는 항목으로 한 단계씩 내려갑니다 — 원천 서류까지. 트리(넓은 화면은 오른쪽, 휴대폰은 아래)는 여러 단계를 한 번에 펼쳐 비교하고, 위의 경로를 누르면 위 단계로 돌아갑니다.</p>
+  <div id="drillBody"></div>
+</section>
+
+<section id="tab-flow" hidden>
   <h2 data-en="At a glance: how Form 1040 computes tax">한 줄 요약: Form 1040의 계산 순서</h2>
   <div class="overview" id="overview"></div>
 
@@ -12969,7 +13128,7 @@ function updBack(){
 }
 document.getElementById('pcalc').addEventListener('click',e=>{ e.stopPropagation(); const dg=ACTIVE||main;
   const go=e.target.closest('[data-tgo]'); if(go){ navTo(go.dataset.tgo,go.dataset.v); return; }
-  const pk=e.target.closest('[data-tpeek]'); if(pk){ const src=pk.dataset.tpeek, cur=dg.sel; showFlowSheet(); setTimeout(()=>peekFlow(dg,cur,src,'in',true),30); return; }
+  const pk=e.target.closest('[data-tpeek]'); if(pk){ const src=pk.dataset.tpeek, cur=dg.sel; showFlowSheet(true); setTimeout(()=>peekFlow(dg,cur,src,'in',true),30); return; }
   if(e.target.closest('tr.trace')) return;
   const r=e.target.closest('tr[data-i]'); if(r) toggleTrace(+r.dataset.i);
 });
@@ -12993,7 +13152,7 @@ function renderCalc(dg,id,C,exv,inf){
     h+=t.map((r,i)=>{ const src=r[5]&&r[5]!==id&&dg.info[r[5]]?r[5]:null;
       return `<tr data-i="${i}" class="${r[4]?'lim':''}${src?' lk':''}${PHIT&&r[3]===PHIT?' hit':''}"${src?` data-go="${src}"`:''} title="${tr('클릭하면 이 금액의 출처와 최종 결과를 아래에 펼쳐 보여줍니다','Click to trace where this amount comes from and what it becomes')}">
         <td class="no">${i+1}</td><td class="op">${r[0]||''}</td>
-        <td>${tr(r[1],r[2])}${r[4]?`<span class="limtag">${tr('한도','LIMIT')}</span>`:''}${src?`<div class="srcchip">← ${dg.info[src].title}</div>`:`<div class="srcchip none">${tr('예시 사실·규정 값','Example fact / rule value')}</div>`}</td>
+        <td>${tr(r[1],r[2])}${r[4]?`<span class="limtag">${tr('한도','LIMIT')}</span>`:''}${src?`<div class="srcchip">${dg===main&&isDown(id,src)?'→':'←'} ${dg.info[src].title}</div>`:`<div class="srcchip none">${tr('예시 사실·규정 값','Example fact / rule value')}</div>`}</td>
         <td class="v">${r[3]}</td>${run?`<td class="v rn">${fmt$(run[i])}</td>`:''}</tr>`; }).join('');
     h+=`<tr class="res"><td class="no"></td><td class="op">=</td><td>${inf.title}</td><td class="v">${exv}</td>${run?'<td></td>':''}</tr></table>`;
   } else h+=`<div class="pnote"><b>${exv}</b></div>`;
@@ -13016,7 +13175,7 @@ function traceHTML(i){
   const {dg,id,C,exv,inf,run}=CALCCTX, r=C.t[i], src=r[5]&&r[5]!==id&&dg.info[r[5]]?r[5]:null, lab=tr(r[1],r[2]);
   let h='<div class="trace-in">';
   // 1. where it comes from
-  h+=`<div class="tstep"><span class="tn">1</span><div class="tb"><div class="tt">${tr('어디서 왔나','Where it comes from')}</div>`;
+  h+=`<div class="tstep"><span class="tn">1</span><div class="tb"><div class="tt">${dg===main&&src&&isDown(id,src)?tr('어디로 가나 (이 서류가 출발점)','Where it goes (this document is the starting point)'):tr('어디서 왔나','Where it comes from')}</div>`;
   if(src){ const si=dg.info[src];
     h+=`<div class="tsrc"><b>${si.title}</b>${si.sub?` · <span>${si.sub}</span>`:''} <span class="tamt">${AV(src)||''}</span></div><div class="tsub">${tr('★ = 그중 이 줄로 들어온 금액','★ = the part that comes into this row')}</div>${miniCalc(dg,src,id,r[3])}
       <div class="tbtn"><button data-tpeek="${src}">📍 ${tr('흐름도에서 출처 보기','Show the source in the flow')}</button><button class="go" data-tgo="${src}" data-v="${r[3]}">${tr('출처 칸 시트로 열기 →','Open the source as a sheet →')}</button></div>`;
@@ -13078,6 +13237,7 @@ function registerSheet(dg,id){
 }
 function sheetAmt(sh){ return (SHOW_AMT&&sh.dg===main)?(AV(sh.id)||''):''; }
 function renderSheetbar(){
+  document.body.classList.toggle('nosheet',!SHEETS.length);
   const box=document.getElementById('sbtabs');
   let h=`<span class="sbt flow${SHEET_ACTIVE==='flow'&&!SPLIT?' on':''}" data-k="flow" title="${tr('흐름도 전체 보기','Show the whole flow')}">📊 ${tr('Flow 전체','Full flow')}</span>`;
   h+=SHEETS.map(sh=>{ const inf=sh.dg.info[sh.id]||{title:sh.id}, a=sheetAmt(sh);
@@ -13099,7 +13259,7 @@ function applyMode(){
   renderSheetbar();
   if(wasSplit!==split) requestAnimationFrame(()=>{ refitDiagrams(); panel.classList.toggle('narrow',panel.offsetWidth<640); });
 }
-function showFlowSheet(){ SHEET_ACTIVE='flow'; applyMode(); }
+function showFlowSheet(force){ SHEET_ACTIVE='flow'; if(force&&document.getElementById('tab-flow').hidden){ const keep=ACTIVE; showTab('flow'); if(!SHOW_AMT) setAmt(true); main.ensure(); } applyMode(); }
 function activateSheet(k){
   if(k==='flow'){ if(SPLIT){ const dg=ACTIVE||main; if(dg.sel) dg.focus(dg.sel); } else showFlowSheet(); return; }
   const sh=SHEETS.find(x=>x.k===k); if(!sh) return;
@@ -13131,8 +13291,11 @@ function peekFlow(dg,cur,other,dir,scroll){
   (dg.E||[]).forEach(e=>{ if(!e.path) return; if((e.from===f&&e.to===t)||(e.spine&&(e.keys||[]).includes('L:'+f+'>'+t))){ e.path.classList.add('peek'); dg.svg.appendChild(e.path); PEEK.push(e.path);} });
   if(scroll) dg.reveal(other);
 }
+/* some ledger rows of source documents / feeder forms point to where the amount GOES, not where it came from */
+function isDown(x,y){ if(!y||!main.info[x]||!main.info[y]) return false; const k=main.info[x].kind; if(y==='L11b'||y==='L11a') return false;
+  const o=(main.out[x]||[]).some(e=>e.to===y), i=(main.inn[x]||[]).some(e=>e.from===y); if(o&&!i) return true; if(i) return false; return k==='src'||k==='k1'; }
 let CALCREV=null;
-function calcRev(){ if(CALCREV) return CALCREV; CALCREV={}; Object.entries(EX.calc||{}).forEach(([to,C])=>((C&&C.t)||[]).forEach(r=>{ if(r[5]) (CALCREV[r[5]]=CALCREV[r[5]]||[]).push({to,calc:true,label:tr(r[1],r[2]),lab:[r[1],r[2]],val:r[3]}); })); return CALCREV; }
+function calcRev(){ if(CALCREV) return CALCREV; CALCREV={}; Object.entries(EX.calc||{}).forEach(([to,C])=>((C&&C.t)||[]).forEach(r=>{ if(r[5]&&!isDown(to,r[5])) (CALCREV[r[5]]=CALCREV[r[5]]||[]).push({to,calc:true,label:tr(r[1],r[2]),lab:[r[1],r[2]],val:r[3]}); })); return CALCREV; }
 function flowKind(dg,o,other){
   if(o.calc) return ['cl',tr('계산에 사용','Used in the computation')];
   if(o.logic) return ['sum',tr('합계에 포함','Added into a total')];
@@ -13148,7 +13311,7 @@ function renderFlow(dg,id,showEx,exv){
   const ins=uniq(dg.inn[id],'from'), outs=uniq(dg.out[id],'to');
   if(showEx&&dg===main){
     const hi=new Set(ins.map(o=>o.from)), ho=new Set(outs.map(o=>o.to));
-    ((EX.calc[id]||{}).t||[]).forEach(r=>{ const f=r[5]; if(f&&f!==id&&dg.info[f]&&!hi.has(f)){ hi.add(f); ins.push({from:f,calc:true,label:tr(r[1],r[2]),val:r[3]}); } });
+    ((EX.calc[id]||{}).t||[]).forEach(r=>{ const f=r[5]; if(f&&f!==id&&dg.info[f]&&!hi.has(f)&&!isDown(id,f)){ hi.add(f); ins.push({from:f,calc:true,label:tr(r[1],r[2]),val:r[3]}); } });
     (calcRev()[id]||[]).forEach(o=>{ if(o.to!==id&&dg.info[o.to]&&!ho.has(o.to)){ ho.add(o.to); outs.push(o); } });
   }
   const amt=x=>showEx?(AV(x)||(dg.info[x].kind==='row'?'$0':'')):'';
@@ -13186,7 +13349,7 @@ function renderFlow(dg,id,showEx,exv){
 }
 document.getElementById('pflow').addEventListener('click',e=>{
   e.stopPropagation(); const dg=ACTIVE||main, cur=dg.sel; const fb=e.target.closest('.fbox');
-  if(e.target.closest('.fself')){ clearPeek(); if(!SPLIT) showFlowSheet(); setTimeout(()=>dg.reveal(cur),30); return; }
+  if(e.target.closest('.fself')){ clearPeek(); if(!SPLIT) showFlowSheet(true); setTimeout(()=>dg.reveal(cur),30); return; }
   if(!fb||!cur) return; const other=fb.dataset.o, dir=fb.dataset.dir;
   if(e.target.closest('.fb-go')){ clearPeek(); navTo(other); return; }
   if(!e.target.closest('.fb-peek')){ // expand computation inside the box + link to calc rows
@@ -13196,7 +13359,7 @@ document.getElementById('pflow').addEventListener('click',e=>{
     if(open&&dir==='in'){ const ri=(((EX.calc[cur]||{}).t)||[]).findIndex(r=>r[5]===other); if(ri>=0){ const tb=document.querySelector(`#pcalc tr[data-i="${ri}"]`); if(tb&&!tb.classList.contains('act')) toggleTrace(ri); } }
     return; }
   document.querySelectorAll('#pflow .fbox.on').forEach(x=>x.classList.remove('on')); fb.classList.add('on');
-  PEEKLOCK=[other,dir]; if(!SPLIT){ showFlowSheet(); setTimeout(()=>peekFlow(dg,cur,other,dir,true),30); } else peekFlow(dg,cur,other,dir,true);
+  PEEKLOCK=[other,dir]; if(!SPLIT){ showFlowSheet(true); setTimeout(()=>peekFlow(dg,cur,other,dir,true),30); } else peekFlow(dg,cur,other,dir,true);
 });
 document.getElementById('pflow').addEventListener('mouseover',e=>{ const fb=e.target.closest('.fbox'); const dg=ACTIVE||main; if(!fb||!dg.sel) return; peekFlow(dg,dg.sel,fb.dataset.o,fb.dataset.dir,false); });
 document.getElementById('pflow').addEventListener('mouseleave',()=>{ const dg=ACTIVE||main; if(PEEKLOCK&&dg.sel) peekFlow(dg,dg.sel,PEEKLOCK[0],PEEKLOCK[1],false); else clearPeek(); });
@@ -13472,7 +13635,9 @@ document.querySelectorAll('[data-kz]').forEach(b=>b.addEventListener('click',()=
    ===================================================================== */
 function showTab(t){
   document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));
-  ['flow','k1','rules','ex','orig'].forEach(x=>document.getElementById('tab-'+x).hidden=(x!==t));
+  ['drill','flow','k1','rules','ex','orig'].forEach(x=>document.getElementById('tab-'+x).hidden=(x!==t));
+  if(t==='drill') renderDrill();
+  const tb=document.querySelector('.tab.on'), bar=tb&&tb.parentNode; if(bar&&bar.scrollWidth>bar.clientWidth) bar.scrollLeft=tb.offsetLeft-bar.offsetLeft-(bar.clientWidth-tb.offsetWidth)/2;
   if(t==='orig') renderAudit();
   if(ACTIVE){ACTIVE.clear();}
   if(t==='flow') main.ensure();
@@ -13481,8 +13646,132 @@ function showTab(t){
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
 document.addEventListener('click',e=>{ if(!panel.contains(e.target) && ACTIVE && !e.target.closest('.node,.row,.ov,.chip,.btn,.subtab,.tab,#presize,#sheetbar,.omodal')) { ACTIVE.clear(); } });
 
+/* =====================================================================
+   ⓪ Tax formula drill-down: waterfall (A) + expandable calculation tree (B)
+   ===================================================================== */
+const DTOP=[
+  ['sec','소득 → 과세소득','Income → taxable income'],
+  ['L9','sub','총소득','Total income','line 1z~8 합계','lines 1z–8'],
+  ['L10','-','소득조정 (Sch 1 Part II)','Adjustments (Sch 1 Part II)','',''],
+  ['L11a','sub','조정총소득 AGI','Adjusted gross income (AGI)','9 − 10','9 − 10'],
+  ['L12e','-','표준·항목별 공제','Standard or itemized deduction','',''],
+  ['L13a','-','추가 공제 (Sch 1-A line 44)','Additional deductions (Sch 1-A, line 44)','',''],
+  ['L13b','-','QBI 공제 (Form 8995 / 8995-A)','QBI deduction (Form 8995 / 8995-A)','',''],
+  ['L15','sub','과세소득','Taxable income','11b − 14','11b − 14'],
+  ['sec','세액 → 총세액','Tax → total tax'],
+  ['L16','sub','세액 (line 16)','Tax (line 16)','세율표·QDCG 워크시트','tax table / QDCG worksheet'],
+  ['L17','+','Sch 2 line 3 (AMT·초과 APTC)','Sch 2 line 3 (AMT · excess APTC)','',''],
+  ['L18','sub','공제 전 세액','Tax before credits','16 + 17','16 + 17'],
+  ['L21','-','세액공제 (19 + 20)','Credits (19 + 20)','',''],
+  ['L22','sub','공제 후 세액','Tax after credits','18 − 21','18 − 21'],
+  ['L23','+','기타 세금 (Sch 2 Part II)','Other taxes (Sch 2 Part II)','',''],
+  ['L24c','sub','총세액','Total tax','22 + 23 (+24b)','22 + 23 (+24b)'],
+  ['sec','납부 → 환급','Payments → refund'],
+  ['L33','sub','총납부','Total payments','25d + 26 + 32c','25d + 26 + 32c'],
+  ['L24c','-','총세액','Total tax','',''],
+  ['L38','-','예정납부 가산세 (38)','Estimated tax penalty (38)','',''],
+  ['L34','sub','과오납','Overpaid','33 − 24 − 38','33 − 24 − 38'],
+  ['L36','-','다음 해 예정납부로 이월','Applied to 2027 estimated tax','',''],
+  ['L35a','sub','환급','Refund','34 − 36','34 − 36'],
+];
+let DPATH=['TOP'];
+const dinf=id=>(main.info[id]||{title:id,sub:''});
+const dval=id=>{ const v=lastNum(AV(id)); return v==null?null:v; };
+const desc=s=>String(s||'').replace(/<[^>]+>/g,'');
+function dgo(id){ const k=DPATH.indexOf(id); if(k>=0) DPATH=DPATH.slice(0,k+1); else DPATH.push(id); renderDrill(); document.getElementById('tab-drill').scrollIntoView({block:'start'}); }
+function dbar(a,b,scale,cls){ const x0=Math.min(a,b),x1=Math.max(a,b); return `<div class="dtrk"><div class="dbar ${cls}" style="left:${(x0-scale.min)/scale.w*100}%;width:${Math.max(.4,(x1-x0)/scale.w*100)}%"></div>${scale.min<0?`<div class="dzero" style="left:${-scale.min/scale.w*100}%"></div>`:''}</div>`; }
+function mkScale(vals){ let mn=0,mx=0; vals.forEach(v=>{ if(v==null||!isFinite(v)) return; mn=Math.min(mn,v); mx=Math.max(mx,v); }); return {min:mn,w:(mx-mn)||1}; }
+function crumbs(){
+  return `<nav class="dcrumb">${DPATH.map((p,k)=>{ const t=p==='TOP'?tr('세액 공식','Tax formula'):dinf(p).title; return k===DPATH.length-1?`<b>${t}</b>`:`<a data-dc="${p}">${t}</a>`; }).join('<span>›</span>')}</nav>`;
+}
+function renderTop(){
+  let h='', secs=[], cur=null;
+  DTOP.forEach(r=>{ if(r[0]==='sec'){ cur={t:tr(r[1],r[2]),rows:[]}; secs.push(cur); } else if(AV(r[0])) cur.rows.push(r); });
+  secs.forEach(sec=>{
+    let run=0; const pts=[];
+    sec.rows.forEach(r=>{ const v=dval(r[0])||0; if(r[1]==='sub') run=v; else run+=r[1]==='+'?v:-v; pts.push(run); });
+    const sc=mkScale(pts.concat(sec.rows.map(r=>dval(r[0])||0)));
+    run=0;
+    h+=`<div class="dsec">${sec.t}</div><div class="dwf">`;
+    sec.rows.forEach(r=>{ const id=r[0], v=dval(id)||0; let a,b,cls;
+      if(r[1]==='sub'){ a=0; b=v; run=v; cls='tot'; } else { a=run; run+=r[1]==='+'?v:-v; b=run; cls=r[1]==='+'?'up':'down'; }
+      const t=C_has(id);
+      h+=`<button class="drow${r[1]==='sub'?' sub':''}" data-d="${id}" title="${tr('누르면 구성 항목으로 내려갑니다','Click to drill into its components')}">
+        <span class="dl"><span class="dop">${r[1]==='sub'?'=':r[1]==='+'?'+':'−'}</span>${tr(r[2],r[3])}<small>${dinf(id).title.replace(/^Form 1040 /,'')}${r[4]?` · ${tr(r[4],r[5])}`:''}</small></span>
+        ${dbar(a,b,sc,cls)}<span class="dv">${r[1]==='-'&&v?'−':''}${fmt$(v)}${t?'<i>›</i>':''}</span></button>`; });
+    h+='</div>';
+  });
+  return h;
+}
+function C_has(id){ const C=EX.calc[id]; return !!(C&&C.t&&C.t.length); }
+function stepGo(r,id){ return r[5]&&r[5]!==id&&main.info[r[5]]&&!isDown(id,r[5])?r[5]:null; }
+function stepTo(r,id){ return r[5]&&r[5]!==id&&isDown(id,r[5])?r[5]:null; }
+function renderItem(id){
+  const inf=dinf(id), C=EX.calc[id]||{}, t=C.t||[], exv=AV(id), fin=dval(id), run=runTotals(C,exv);
+  let h=`<div class="dhead"><div><div class="dk">${inf.kind==='row'?(inf.card||''):''}</div><h3>${inf.title}</h3><div class="dsub">${inf.sub||''}</div></div>
+    <div class="damt">${exv||'—'}</div></div>
+    <div class="dacts"><button class="btn" data-sheet="${id}">📄 ${tr('상세 시트 (계산표·원본 서식)','Detail sheet (table · official form)')}</button><button class="btn" data-flow="${id}">🗺 ${tr('흐름도에서 위치 보기','Show in the flow')}</button></div>`;
+  if(!t.length){
+    h+=`<div class="dleaf">${tr('이 금액은 다른 칸에서 계산되지 않습니다 — 서류·예시 사실에서 바로 들어온 값입니다.','This amount is not computed from other boxes — it comes straight from a document or the example facts.')}</div>`;
+  } else {
+    const vals=t.map(r=>pnum(r[3])); const sc=mkScale((run||[]).concat(vals.map(v=>v==null?0:v)).concat([fin||0]));
+    h+=`<div class="dsec">${tr('어떻게 계산되었나','How it is computed')}${run?`<small>${tr('막대 = 한 줄씩 쌓인 누계','bars = running total, row by row')}</small>`:`<small>${tr('막대 = 각 단계의 금액 (한도·비율 단계 포함)','bars = each step’s amount (incl. limit / rate steps)')}</small>`}</div><div class="dwf">`;
+    t.forEach((r,i)=>{ const go=stepGo(r,id), v=vals[i];
+      let bar='<div class="dtrk"></div>';
+      if(v!=null){ if(run){ const a=i?run[i-1]:0; bar=dbar(a,run[i],sc,i===0?'tot':(r[0]==='−'||r[0]==='-')?'down':'up'); } else bar=dbar(0,v,sc,r[4]?'lim':(r[0]==='min'||r[0]==='→'||r[0]==='×')?'tot':(r[0]==='−'||r[0]==='-')?'down':'up'); }
+      h+=`<button class="drow${go?'':' leaf'}${r[4]?' lim':''}" ${go?`data-d="${go}"`:''} title="${go?tr('누르면 이 금액의 출처로 내려갑니다','Click to drill into where this amount comes from'):tr('예시 사실·규정 값 (더 내려갈 곳 없음)','Example fact / rule value (nothing below)')}">
+        <span class="dl"><span class="dop">${r[0]||'·'}</span>${tr(r[1],r[2])}${r[4]?`<em>${tr('한도','LIMIT')}</em>`:''}<small>${go?`← ${dinf(go).title}`:stepTo(r,id)?`→ ${dinf(stepTo(r,id)).title}${tr('(으)로 감','')}`:tr('예시 사실·규정 값','example fact / rule value')}${run?` · ${tr('누계','running')} ${fmt$(run[i])}`:''}</small></span>
+        ${bar}<span class="dv">${r[3]}${go?'<i>›</i>':''}</span></button>`; });
+    h+=`<div class="drow res"><span class="dl"><span class="dop">=</span>${inf.title}</span>${fin!=null?dbar(0,fin,sc,'tot'):'<div class="dtrk"></div>'}<span class="dv">${exv}</span></div></div>`;
+    if(C.note) h+=`<p class="dnote">${tr(C.note[0],C.note[1])}</p>`;
+  }
+  const outs=outsOf(main,id).slice(0,8);
+  if(outs.length) h+=`<div class="dsec">${tr('이 금액이 이어서 가는 곳','Where this amount goes next')}</div><div class="douts">${outs.map(o=>`<button class="dchip" data-d="${o.to}">→ ${dinf(o.to).title} <b>${AV(o.to)||''}</b></button>`).join('')}</div>`;
+  return h;
+}
+/* ---- B: expandable tree ---- */
+function treeNode(id,anc,depth,step){
+  const C=EX.calc[id], kids=(C&&C.t)||[], can=kids.length>0&&!anc.includes(id);
+  const lab=step?`<span class="dtop">${step[0]||'·'}</span>${tr(step[1],step[2])} <span class="dtsrc">← ${dinf(id).title}</span>`:`<b>${dinf(id).title}</b>`;
+  return `<div class="dtn" data-id="${id}" data-anc="${anc.concat(id).join(',')}">
+    <div class="dtl">${can?`<button class="dtog" aria-label="${tr('펼치기','Expand')}">▸</button>`:`<span class="dtog off">${anc.includes(id)?'↺':'·'}</span>`}
+    <a class="dtt" data-d="${id}">${lab}</a><span class="dtv">${step?step[3]:(AV(id)||'')}</span></div><div class="dtk" hidden></div></div>`;
+}
+function treeKids(id,anc){
+  return ((EX.calc[id]||{}).t||[]).map(r=>{ const go=stepGo(r,id);
+    if(go) return treeNode(go,anc,0,r);
+    return `<div class="dtn leaf"><div class="dtl"><span class="dtog off">·</span><span class="dtt"><span class="dtop">${r[0]||'·'}</span>${tr(r[1],r[2])}${r[4]?` <em>${tr('한도','LIMIT')}</em>`:''}</span><span class="dtv">${r[3]}</span></div></div>`; }).join('');
+}
+function toggleNode(n,open){
+  const k=n.querySelector(':scope>.dtk'), b=n.querySelector(':scope>.dtl>.dtog'); if(!b||b.classList.contains('off')) return;
+  const want=open==null?k.hidden:open; if(want&&!k.innerHTML) k.innerHTML=treeKids(n.dataset.id,n.dataset.anc.split(','));
+  k.hidden=!want; b.textContent=want?'▾':'▸';
+}
+function renderTree(root){
+  const roots=root==='TOP'?['L24c','L34']:[root];
+  return `<div class="dsec">${tr('계산 트리 — 여러 단계를 한 번에 펼치기','Calculation tree — open several levels at once')}<small><button class="lnk" data-tx="2">${tr('2단계 펼치기','Open 2 levels')}</button> · <button class="lnk" data-tx="0">${tr('모두 접기','Collapse all')}</button></small></div>
+    <div class="dtree">${roots.map(r=>treeNode(r,[],0,null)).join('')}</div>`;
+}
+function renderDrill(){
+  const host=document.getElementById('drillBody'); if(!host) return;
+  const cur=DPATH[DPATH.length-1];
+  host.innerHTML=crumbs()+`<div class="dgrid"><div class="dmain">${cur==='TOP'?renderTop():renderItem(cur)}</div><div class="dside">${renderTree(cur)}</div></div>`;
+  host.querySelectorAll('.dtree>.dtn').forEach(n=>toggleNode(n,true));
+}
+document.getElementById('drillBody').addEventListener('click',e=>{
+  const c=e.target.closest('[data-dc]'); if(c){ dgo(c.dataset.dc); return; }
+  const tg=e.target.closest('.dtog'); if(tg){ toggleNode(tg.closest('.dtn')); return; }
+  const tx=e.target.closest('[data-tx]'); if(tx){ const lv=+tx.dataset.tx; const tree=document.querySelector('#drillBody .dtree');
+    if(!lv){ tree.querySelectorAll('.dtn').forEach(n=>toggleNode(n,false)); return; }
+    tree.querySelectorAll(':scope>.dtn').forEach(n=>{ toggleNode(n,true); n.querySelectorAll(':scope>.dtk>.dtn').forEach(m=>toggleNode(m,true)); }); return; }
+  const sh=e.target.closest('[data-sheet]'); if(sh){ e.stopPropagation(); if(!SHOW_AMT) setAmt(true); PNAV=false; main.sel=sh.dataset.sheet; openPanel(main,sh.dataset.sheet); return; }
+  const fl=e.target.closest('[data-flow]'); if(fl){ goFlow(fl.dataset.flow); return; }
+  const d=e.target.closest('[data-d]'); if(d){ dgo(d.dataset.d); }
+});
+document.getElementById('drillBody').addEventListener('mouseover',e=>{ const r=e.target.closest('.drow[data-d],.dtt[data-d]'); document.querySelectorAll('#drillBody .hot').forEach(x=>x.classList.remove('hot')); if(r){ const id=r.dataset.d; document.querySelectorAll(`#drillBody [data-d="${id}"]`).forEach(x=>x.classList.add('hot')); } });
+
 function redrawAll(){ [main,k1].forEach(d=>{ if(d.stage.offsetWidth){ d.draw(); if(d.autoFit) d.fit(); } }); }
-window.addEventListener('load',()=>{ applyMode(); main.ensure(); requestAnimationFrame(refitDiagrams); });
+window.addEventListener('load',()=>{ applyMode(); if(!document.getElementById('tab-flow').hidden) main.ensure(); renderDrill(); requestAnimationFrame(refitDiagrams); });
 if(document.fonts&&document.fonts.ready) document.fonts.ready.then(redrawAll);
 let rz; window.addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{ applyMode();[main,k1].forEach(d=>{ if(d.stage.offsetWidth&&d.autoFit) d.fit(); });},120);});
 function setLang(l){
@@ -13499,10 +13788,23 @@ function setLang(l){
   if(!document.getElementById('tab-flow').hidden) main.ensure();
   if(!document.getElementById('tab-k1').hidden) k1.ensure();
   try{ renderSheetbar(); }catch(err){}
+  try{ renderDrill(); }catch(err){}
 }
 document.querySelectorAll('.lbtn').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 setLang(LANG);
 main.ensure();
+
+/* ---- app back button: close the open layer before leaving the app ---- */
+{ document.querySelector('header .sub').addEventListener('click',e=>e.currentTarget.classList.toggle('all'));
+  const om=document.getElementById('omodal'); let guard=false, skip=false;
+  const deep=()=>!om.hidden||SHEET_ACTIVE!=='flow'||(!document.getElementById('tab-drill').hidden&&DPATH.length>1);
+  const sync=()=>{ if(deep()&&!guard){ guard=true; history.pushState({ustax:1},''); } else if(!deep()&&guard){ guard=false; skip=true; history.back(); } };
+  document.addEventListener('click',()=>setTimeout(sync,80),true);
+  document.addEventListener('keydown',()=>setTimeout(sync,80),true);
+  addEventListener('popstate',()=>{ if(skip){ skip=false; return; } if(!guard) return; guard=false;
+    if(!om.hidden) om.hidden=true; else if(SHEET_ACTIVE!=='flow'){ if(PHIST.length) goBack(); else closePanel(); } else if(DPATH.length>1){ DPATH.pop(); renderDrill(); }
+    setTimeout(sync,150); }); }
 </script>
+<script src="pwa.js" defer></script>
 </body>
 </html>
