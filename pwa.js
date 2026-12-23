@@ -14,26 +14,26 @@
 
   const css = document.createElement('style');
   css.textContent = `
-.pwa-card,.pwa-note{position:fixed;z-index:90;left:calc(12px + env(safe-area-inset-left,0px));right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(var(--bar,0px) + env(safe-area-inset-bottom,0px) + 12px);max-width:440px;margin-inline:auto;box-sizing:border-box;color:#0f172a;font-size:14px;line-height:1.5;word-break:keep-all}
-.pwa-card{background:#fff;border:1px solid #dbe2ea;border-radius:18px;box-shadow:0 14px 40px rgba(15,23,42,.24);padding:14px;display:grid;grid-template-columns:48px minmax(0,1fr) 40px;gap:4px 12px;align-items:center;animation:pwa-in .32s ease-out}
+.pwa-card,.pwa-note{position:fixed;z-index:90;left:calc(12px + env(safe-area-inset-left,0px));right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(var(--bar,0px) + env(safe-area-inset-bottom,0px) + 12px);max-width:440px;margin-inline:auto;box-sizing:border-box;color:#1d1d1f;font-size:14px;line-height:1.5;word-break:keep-all}
+.pwa-card{background:#fff;border-radius:26px;box-shadow:0 24px 70px rgba(0,0,0,.28);padding:20px;display:grid;grid-template-columns:48px minmax(0,1fr) 40px;gap:4px 12px;align-items:center;animation:pwa-in .32s ease-out}
 .pwa-card img{width:48px;height:48px;display:block}
-.pwa-card b{display:block;font-size:15.5px}
-.pwa-card p{margin:0;color:#475569;font-size:13.5px}
+.pwa-card b{display:block;font-size:17px;font-weight:700;letter-spacing:-.02em}
+.pwa-card p{margin:0;color:#6e6e73;font-size:14px}
 .pwa-card ol{grid-column:1/-1;margin:8px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:8px}
 .pwa-card li{counter-increment:s;display:flex;gap:10px;align-items:center}
-.pwa-card li::before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;background:#e0e9ff;color:#16307a;font-weight:800;display:grid;place-items:center;font-size:13px}
+.pwa-card li::before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;background:#1d1d1f;color:#fff;font-weight:600;display:grid;place-items:center;font-size:13px}
 .pwa-card svg{width:20px;height:20px;vertical-align:-4px;margin-inline:2px}
-.pwa-card .x{align-self:start;width:40px;height:40px;margin:-6px -6px 0 0;border:0;background:none;color:#64748b;font-size:22px;line-height:1;cursor:pointer}
-.pwa-go{grid-column:1/-1;margin-top:10px;min-height:46px;border:0;border-radius:12px;background:#1d4ed8;color:#fff;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
-.pwa-note{background:#0f172a;color:#fff;border-radius:14px;padding:10px 10px 10px 16px;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 10px 30px rgba(15,23,42,.3)}
-.pwa-note button{min-height:40px;padding:0 14px;border:0;border-radius:10px;background:#fff;color:#0f172a;font:inherit;font-weight:800;cursor:pointer;white-space:nowrap}
+.pwa-card .x{align-self:start;width:40px;height:40px;margin:-6px -6px 0 0;border:0;background:none;color:#86868b;font-size:22px;line-height:1;cursor:pointer}
+.pwa-go{grid-column:1/-1;margin-top:10px;min-height:50px;border:0;border-radius:999px;background:#0071e3;color:#fff;font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+.pwa-note{background:#1d1d1f;color:#fff;border-radius:999px;padding:8px 8px 8px 22px;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 14px 40px rgba(0,0,0,.32)}
+.pwa-note button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:#fff;color:#000;font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
 .pwa-inst{min-height:40px;padding:0 14px;border:1px solid rgba(255,255,255,.45);border-radius:10px;background:none;color:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
 @keyframes pwa-in{from{transform:translateY(16px);opacity:0}}
 @media (prefers-reduced-motion:reduce){.pwa-card{animation:none}}`;
   document.head.append(css);
 
-  const share = '<svg viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg>';
-  const plus = '<svg viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg>';
+  const share = '<svg viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg>';
+  const plus = '<svg viewBox="0 0 24 24" fill="none" stroke="#0071e3" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg>';
 
   function close() { if (card) { card.remove(); card = null; } }
   function show() {
