@@ -2,7 +2,7 @@
    - Opens the saved copy at once, then checks for a newer one in the background.
    - Every page visited on this site is saved and opens offline.
    Change VERSION only when this file's logic or the CORE list changes; page edits need nothing. */
-const VERSION = 'us-tax-v3';
+const VERSION = 'us-tax-v4';
 const CORE = ['./', 'index.html', 'Form1040.html', 'offline.html', 'manifest.webmanifest', 'pwa.js', 'fonts/us-tax-sans.woff2',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 const SCOPE = new URL('./', self.location).href;
